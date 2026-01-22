@@ -1,0 +1,534 @@
+body {
+ flex-direction: column;
+  background-color: azure;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  body {
+      display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    /* width: 100vw; */
+    /* height: 100vh; */
+     background-color: azure;
+      margin: auto;
+     
+  }
+}
+
+
+
+#navbar{
+     display: flex;
+  align-items: center;
+  background-color: rgb(255, 255, 255);  /* 🔥 IMPORTANT */
+  border-bottom: 4px solid rgba(239, 224, 212, 0.35);
+}
+@media (min-width: 768px) {
+  #navbar{
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 10px 20px;
+  background-color: rgb(255, 255, 255);  /* 🔥 IMPORTANT */
+  border-bottom: 4px solid rgba(239, 224, 212, 0.35);
+  }
+} 
+
+
+
+#navbar button {
+    border-radius: 8px;
+    color: white;
+    background-color: #258CF4;
+    outline: none;
+    border: none;  
+    cursor: pointer;
+    font-size: 10px;   
+}
+@media (min-width: 768px){
+  #navbar button {
+    border-radius: 8px;
+    padding: 5px 10px 4px 10px;
+    color: white;
+    background-color: #258CF4;
+    outline: none;
+    border: none;     
+    margin: 30px 3px 3px 3px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+}
+
+
+
+#couple{
+  display: flex;
+  font-size: 10px;
+}
+@media (min-width: 768px){
+  #couple{
+  display: flex;
+    font-size: 21px;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+}
+}
+
+
+#couple h3{
+  margin: 0px;
+  padding: 0px;
+}
+
+#couple h4{
+ color: #258CF4;
+  margin: 0;
+  padding: 0;
+  font-size: 10px;
+}
+
+#navbar h4{ 
+  background-color: #258CF4;
+  color: #f0f8ff;
+    border-radius: 5px;
+}
+@media (min-width: 768px){
+#navbar h4{ 
+  background-color: #258CF4;
+  color: #f0f8ff;
+margin: 30px 2px 5px 70px;
+    padding: 1px 1px 0px 1px;
+    border-radius: 5px;
+    font-size: 20px;  }
+}
+
+#navbar h3{ 
+  color: #258CF4;
+  margin: 0;
+  padding: 0;    
+}
+@media (min-width: 768px){
+  #navbar h3{ 
+  color: #258CF4;
+      margin: 30px 3px 3px 3px;
+}
+}
+
+#navbar ul{
+    display: flex;
+  font-size: 7px;
+  padding: 0;
+  margin: 12px;
+  gap: 8px;
+  list-style: none;
+  margin-left: 20px;  
+  cursor: pointer;
+}
+
+@media (min-width: 768px){
+  #navbar ul{
+list-style: none;
+    display: flex;
+    margin: 0px;
+    gap: 25px; 
+    padding: 25px 2px 2px 30px;
+    font-size: 15px;
+    cursor: pointer;
+}
+}
+
+#login{
+display: flex;  
+  gap: 7px;
+  margin: 5px;
+  padding: 0px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+@media (min-width: 768px){
+  #login{
+ display: flex;
+  align-items: baseline;
+  justify-content: end;
+  cursor: pointer;
+}
+}
+
+#signin{
+  /* margin: 0 1rem 0; */
+  font-size: 10px;
+  color: rgb(90, 90, 235);
+  font-size: 10px;
+  cursor: pointer;
+}
+@media (min-width: 768px){
+  #signin{
+  margin: 0 1rem 0;
+  color: rgb(90, 90, 235);
+   font-size: 20px;
+   cursor: pointer;
+}
+}
+
+#signup-button{
+   font-size: 10px;
+   cursor: pointer;
+}
+@media (min-width: 768px){
+  #signup-button{
+  margin: 0 1rem 0;
+  cursor: pointer;
+  /* font-size: 15px; */
+}
+}
+
+#page {
+  background-color: #F0F7FE;
+    border: 50px;
+    border-radius: 10px;
+    display: flex;
+    margin: 5px;
+}
+@media (min-width: 768px){
+  #page {
+  background-color: #F0F7FE;
+    display: flex;
+    gap: 200px;
+    border: 50px;
+    padding: 50px;
+    margin: 10px;
+    border-radius: 10px;}
+
+@media (min-width: 768px){
+#text {
+  text-align: center;
+  font-size: 15px;
+  width: 100%;
+}
+}
+}
+
+
+
+#page #text button{
+ background-color: #258CF4;
+ border-radius: 5px;
+ border: none;
+ font-size: 10px;
+ cursor: pointer;
+}
+@media (min-width: 768px){
+#page #text button{
+ background-color: #258CF4;
+ border-radius: 5px;
+ border: none;
+ cursor: pointer;
+ font-size: 20px;
+}
+}
+
+#img{
+  width: 100%;
+  max-width: 500px;
+  height: 50%;
+}
+@media (min-width: 768px){
+  #img{
+      margin: 0px 80px 20px 0px;
+}
+}
+
+#img img{ 
+width: 80%;
+  max-width: 350px;
+  height: 50%;
+  border: 10px;
+  border-radius: 15px;
+ margin: 40px 2px 3px 30px;
+}
+@media (min-width: 768px){
+  #img img{
+width: 130%;
+ max-width: 321px;
+  height: 50%;
+  border: 10px;
+  border-radius: 15px;
+ margin: 40px 2px 3px 0px;
+}
+}
+#text h1{
+  font-size: 20px;
+  margin: 0px;  
+ margin-top: 20px;
+}
+@media (min-width: 768px){
+#text h1{
+  font-size: 50px;
+  margin: 0px;  
+ margin-top: 20px;
+}
+}
+
+
+
+#text{
+  text-align: center;
+  font-size: 15px;
+}
+#text p{
+  font-size: 10px;
+  margin: 0px;
+}
+@media (min-width: 768px){
+  #text p{
+  font-size: 15px;
+  margin: 0px;
+}
+}
+
+#task{
+   background-color: #F9FAFA;
+}
+@media (min-width: 768px){
+  #task{
+   background-color: #F9FAFA;
+   margin: 20px;
+   padding: 10px
+}
+}
+
+#text h2{
+    font-size: 20px;
+    text-align: center;
+}
+ @media (min-width: 768px){
+  #text h2{
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+    font-size: 30px;
+}
+ }
+
+ #component{
+   display: flex;
+  gap: 150px;
+  margin: 10px;
+  gap: 30px;
+  font-size: 10px;
+}
+@media (min-width: 768px){
+   #component{
+  display: flex;
+    gap: 150px;
+    margin: 15px;
+    padding: 10px;
+    justify-content: center;
+    font-size: larger;
+}
+}
+
+#Task #text{
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+
+#dowland{
+text-align: center;
+  justify-content: center;
+}
+#p1{
+       text-align: center;
+    color: white;
+    background-color: #258CF4;
+    border-radius: 30px;
+}
+@media (min-width: 768px) {
+  #p1{
+    text-align: center;
+    color: white;
+    background-color: #258CF4;
+    border-radius: 30px;
+    font-size: 50px;
+  }
+}
+#workflow{
+  text-align: center;
+    justify-content: center;
+}
+
+#p2{
+       text-align: center;
+    color: white;
+    background-color: #258CF4;
+    border-radius: 30px;
+    /* font-size: 50px; */
+}
+@media (min-width: 768px){
+  #p2{
+       text-align: center;
+    color: white;
+    background-color: #258CF4;
+    border-radius: 30px;
+    font-size: 50px;
+}
+}
+
+#goals{
+  text-align: center;
+    justify-content: center;
+}
+#p3{
+      text-align: center;
+    color: white;
+    background-color: #258CF4;
+    /* border-radius: 30px; */
+    /* font-size: 50px; */
+}
+@media (min-width: 768px){
+  #p3{
+      text-align: center;
+    color: white;
+    background-color: #258CF4;
+    border-radius: 30px;
+    font-size: 50px;
+}
+}
+
+
+#experience{
+  text-align: center;
+  margin: 10px;
+  padding: auto;
+}
+
+#experience h1{
+font-size: 30px;
+}
+@media (min-width: 768px){
+  #experience h1{
+font-size: 30px;
+}
+}
+
+.feedback{
+   display: flex;
+  font-size: 10px;
+  margin: 20px;
+  padding: 0px;
+  gap: 10px;
+} 
+@media (min-width: 768px){
+  .feedback{
+    display: flex;
+    gap: 200px;
+    margin: 20px;
+    padding: 20px;
+    justify-content: center;
+    font-size: larger;
+}
+}
+#userx h6{
+  margin: 0px;
+}
+#usery h6{
+  margin: 0px;
+}
+
+#join1{
+display: flex;
+gap: 5px;
+}
+
+#join2{
+display: flex;
+gap:  5px;
+}
+
+.span{
+   list-style: none;
+   display: flex;
+  font-size: 7px;
+}
+@media (min-width: 768px){
+  .span{
+   display: flex;
+   list-style: none;
+   gap: 120px;
+   justify-content: center;
+    font-size: smaller;
+}
+}
+ 
+#company ul{
+ list-style: none;
+}
+
+#resources ul{
+   list-style: none;
+} 
+#product ul{
+  list-style: none;
+}
+#support ul{
+  list-style: none;
+}
+
+
+#update{
+  font-size: 10px;
+  margin: 20px;
+}
+@media (min-width: 768px){
+  #update{
+ font-size: 20px;
+    margin: 12px;
+    padding: 24px;
+}
+}
+#update button{
+background-color: #258CF4;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-size: 15px;
+    margin: 5px;
+}
+@media (min-width: 768px){
+  #navbar button {
+     
+    border-radius: 8px;
+    padding: 5px 10px 4px 10px;
+    color: white;
+    background-color: #258CF4;
+    outline: none;
+    border: none;     
+    margin: 30px 3px 3px 3px;
+}
+}
+#update input{
+   padding: 2px;
+  font-size: 10px;
+  width: 100px;
+  margin: 5px;
+  height: 20px;
+  border-radius: 5px;
+  border: none;
+}
+#update center{
+  font-size: 15px;
+}
+@media (min-width: 768px){
+ #center{
+  font-size: 15px;
+}
+}
+
