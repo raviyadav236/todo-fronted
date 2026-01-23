@@ -1,7 +1,8 @@
   import "./signin.css";
   import { useState } from "react";
   import{useNavigate}  from "react-router-dom";
-  const BACKEND_URL = "http://localhost:3000";
+  const BACKEND_URL = import.meta.env.VITE_BACKEND_URL;
+
 
   function Signin() { 
   const[email,setEmail]= useState("");
